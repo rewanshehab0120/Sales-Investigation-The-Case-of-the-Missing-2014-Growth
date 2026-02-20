@@ -6,8 +6,9 @@ This project is a comprehensive data analysis of a global retail company's sales
 ---
 
 ## 📸 Dashboard Preview
-![Dashboard Screenshot](Screenshot 2026-02-20 130309.png)
-*(Replace the link above with your actual image link after uploading it to GitHub)*
+<div align="center">
+  <img src="Screenshot 2026-02-20 130309.png" alt="Dashboard Preview" width="800">
+</div>
 
 ---
 
